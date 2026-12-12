@@ -1,0 +1,13 @@
+# 每個分片的 sha256;在 repo 根目錄驗證:shasum -a 256 -c MANIFEST.sha256
+# 分片合併 = <name>.tar.gz:cat tarballs/<name>.tar.gz.part-* | tar -xz -C <dest>
+b56402f265dcccc7ece720b54712f4201119aed9f688a95a8fa6de85000f28ac  tarballs/common.tar.gz.part-00
+cdb1cc2e4b093aaa61b0faea63ae1616e396d15eaad23df2598fefec74fed250  tarballs/sky130_fd_io.tar.gz.part-00
+aecfb65583fb5c56f911f6a9435268e83db2cbc894c10e5e6211ced47b4c426c  tarballs/sky130_fd_io.tar.gz.part-01
+b05ec1287e823e67bb86df3fb836096daa9cf0da5979efe6e32c8aa4483b8dbf  tarballs/sky130_fd_pr.tar.gz.part-00
+3ff40ca32e1a9e244f5d57f5813533e1c3fde7cc418cbd6bfc4243b01454bcd9  tarballs/sky130_fd_pr_reram.tar.gz.part-00
+6997f12ddafafd421ce7cfe7250d2b896d53405a832a26e5a3dc0f8a9340afc4  tarballs/sky130_fd_sc_hd.tar.gz.part-00
+8b997e2041a60fc5d3709343f9a693939c61a6850a4eb713e37a0eb5fae2c441  tarballs/sky130_fd_sc_hd.tar.gz.part-01
+d53d8d69bcedee1a0925d94b34da5c7a052ef12e267df1dd8391d54532d0e03b  tarballs/sky130_fd_sc_hvl.tar.gz.part-00
+7c3ff7ea2b2cc726abbe3a01b99fd59dacf5efccf72555cdd2fa1f88a4d792f2  tarballs/sky130_ml_xx_hd.tar.gz.part-00
+507596828dc8a1fbac2d62196d021106258ecba05b8fbeda8512b954f4d1c685  tarballs/sky130_sram_macros.tar.gz.part-00
+0e7ac15db5dc244554d6f932e88a5e892a815181b08635778c052d841340d7c0  tarballs/orfs-platform-sky130hd.tar.gz
